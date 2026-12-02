@@ -45,6 +45,9 @@ import {
   JianpuModel
 } from './jianpu_model';
 
+import { GuzhengScore } from './guzheng_score';
+import { GuzhengLayoutOptions } from './guzheng_layout';
+import { renderGuzhengScore } from './guzheng_render';
 import { PITCH_CLASS_NAMES } from './model_constants';
 
 
@@ -109,6 +112,11 @@ type LinkedNoteMap = Map<JianpuNote, LinkedSVGDetails>;
  * Renders `JianpuInfo` data as numbered musical notation (Jianpu) in an SVG element.
  */
 export class JianpuSVGRender {
+  /** 按可用宽度排版古筝总谱，返回可挂载或序列化的完整 SVG。 */
+  public static renderGuzheng(score: GuzhengScore, width: number | GuzhengLayoutOptions = 1000): SVGSVGElement {
+    return renderGuzhengScore(score, width);
+  }
+
   public jianpuInfo: JianpuInfo;
   public jianpuModel: JianpuModel;
   private config: Required<JianpuSVGRenderConfig>; // Use Required for internal consistency

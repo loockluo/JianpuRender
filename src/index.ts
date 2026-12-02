@@ -19,3 +19,6 @@ export * from './jianpu_svg_render';
 export * from './jianpu_model';
 export * from './jianpu_block';
 export * from './jianpu_info';
+export * from './guzheng_score';
+export * from './guzheng_layout';
+export * from './guzheng_render';

@@ -10,6 +10,7 @@ dist/
 
 # Docs-specific files
 !docs/**/*.js
+docs/api/
 # Yarn / npm package handling
 node_modules/
 yarn-error.log

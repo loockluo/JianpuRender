@@ -51,8 +51,8 @@
     "demo:build": "webpack --config webpack/es5.demo.config.ts --mode production",
     "demo:deploy": "gh-pages -d demos",
     "docs:build": "typedoc --options typedoc.json",
-    "docs:serve": "http-server docs/",
-    "docs:clean": "rimraf ./docs/*",
+    "docs:serve": "http-server docs/api/",
+    "docs:clean": "rimraf ./docs/api",
     "docs": "npm run docs:clean && npm run docs:build && npm run docs:serve"
   },
   "author": "flufy3d <flufy3d@gmail.com>",

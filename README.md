@@ -203,3 +203,7 @@ yarn demo:serve
 - SVG绘图引擎：`src/svg_tools.ts`
 - 乐谱解析器：`src/jianpu_model.ts`
 - 渲染管线：`src/jianpu_svg_render.ts`
+
+## 古筝总谱
+
+古筝总谱支持独立声部、双谱表及跨行排版。输入采用结构化的书写音符和演奏标记。公共类型、SVG 调用示例与《战台风》谱例验收条件见[古筝数字谱设计](docs/guzheng.md)。

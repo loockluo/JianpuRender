@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>战台风 · 古筝总谱</title>
+  <style>
+    * { box-sizing: border-box }
+    body { font-family: system-ui,sans-serif; margin: 0; color: #202622; background: #f4f5f1 }
+    main { margin: auto; max-width: 1400px; padding: 24px clamp(12px,3vw,42px) }
+    header { display:flex; align-items:baseline; gap: 1em; flex-wrap:wrap }
+    h1 { margin: .4em 0; font-size: 1.9em }
+    header a { color: #395644 }
+    form { display:flex; align-items:center; flex-wrap:wrap; gap: 12px 18px; margin: 14px 0 }
+    button, select { font:inherit; border: 1px solid #78837a; padding: .45em; border-radius: 4px; color:inherit; background:white }
+    #description { line-height:1.6; max-width:75em }
+    #sheet { background:white; overflow:auto; border:1px solid #d9dfd8 }
+    #sheet svg { width:var(--score-width); height:auto; display:block; margin:0 auto }
+  </style>
+</head>
+<body><main>
+<header><h1>《战台风》古筝总谱</h1><a href="index.html">全部演示</a></header>
+<form>
+  <label>查看乐谱 <select id="excerpt"></select></label>
+  <label id="layout-label">全谱排版 <select id="layout"><option value="original">按原谱换行</option><option value="six">每行六个等宽小节</option></select></label>
+  <label>排版宽度 <select id="width"><option value="1280">1280 px（底本对照）</option><option value="1920">1920 px（宽谱）</option><option value="2560">2560 px（宽谱）</option><option value="1080">1080 px</option><option value="760">760 px</option><option value="540">540 px</option></select></label>
+  <label>阅读缩放 <select id="zoom"><option value="1">100%</option><option value="1.5">150%</option><option value="2">200%</option></select></label>
+  <button id="download" type="button">导出当前谱例 SVG</button>
+</form>
+<p id="description"></p>
+<div id="sheet" aria-label="古筝双手谱"></div>
+<script src="guzheng_bundle.js"></script>
+</main></body></html>
